@@ -3,6 +3,20 @@ name = "qiskit-ibm-transpiler-mcp-server"
 version = "0.4.1"
 description = "MCP server for AI Transpiler IBM Quantum services through local and Qiskit IBM Runtime executions"
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+keywords = ["quantum", "qiskit", "ibm", "mcp", "ai", "quantum-computing", "transpiler"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
 requires-python = ">=3.10,<3.14"
 
 dependencies = [
@@ -36,24 +50,6 @@ all = [
 name = "Qiskit Community"
 email = "qiskit@us.ibm.com"
 
-[project.license]
-text = "Apache-2.0"
-
-keywords = ["quantum", "qiskit", "ibm", "mcp", "ai", "quantum-computing", "transpiler"]
-
-classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Intended Audience :: Developers",
-    "License :: OSI Approved :: Apache Software License",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
-    "Topic :: Scientific/Engineering :: Physics",
-    "Topic :: Software Development :: Libraries :: Python Modules",
-]
-
 [project.urls]
 Homepage = "https://github.com/Qiskit/mcp-servers"
 Repository = "https://github.com/Qiskit/mcp-servers"
@@ -61,7 +57,7 @@ Documentation = "https://github.com/Qiskit/mcp-servers/tree/main/qiskit-ibm-tran
 "Bug Tracker" = "https://github.com/Qiskit/mcp-servers/issues"
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27.0"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
