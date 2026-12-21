@@ -1190,6 +1190,7 @@ qiskit-mcp-servers/
 │   │   ├── langchain_agent.ipynb
 │   │   └── langchain_agent.py
 │   ├── pyproject.toml
+│   ├── LICENSE
 │   ├── README.md
 │   └── run_tests.sh
 ├── examples/
