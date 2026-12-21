@@ -6,7 +6,6 @@ readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 keywords = ["quantum", "qiskit", "ibm", "mcp", "ai", "quantum-computing", "transpiler"]
-
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
