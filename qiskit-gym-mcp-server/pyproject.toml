@@ -1,6 +1,6 @@
 [project]
 name = "qiskit-gym-mcp-server"
-version = "0.4.2"
+version = "0.4.3"
 description = "MCP server for qiskit-gym reinforcement learning quantum circuit synthesis"
 readme = "README.md"
 license = "Apache-2.0"

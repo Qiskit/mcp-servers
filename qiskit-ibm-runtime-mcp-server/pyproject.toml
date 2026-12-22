@@ -1,6 +1,6 @@
 [project]
 name = "qiskit-ibm-runtime-mcp-server"
-version = "0.6.2"
+version = "0.6.3"
 description = "MCP server for IBM Quantum computing services through Qiskit IBM Runtime"
 readme = "README.md"
 license = "Apache-2.0"

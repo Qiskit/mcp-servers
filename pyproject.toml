@@ -25,31 +25,31 @@ classifiers = [
 
 # Meta-package dependencies: installs all MCP servers
 dependencies = [
-    "qiskit-mcp-server>=0.3.2",
-    "qiskit-docs-mcp-server>=0.3.0",
-    "qiskit-ibm-runtime-mcp-server>=0.6.2",
+    "qiskit-mcp-server>=0.3.3",
+    "qiskit-docs-mcp-server>=0.3.1",
+    "qiskit-ibm-runtime-mcp-server>=0.6.3",
     "qiskit-ibm-transpiler-mcp-server>=0.4.2",
 ]
 
 [project.optional-dependencies]
 # Install individual servers
-qiskit = ["qiskit-mcp-server>=0.3.2"]
-docs = ["qiskit-docs-mcp-server>=0.3.0"]
-runtime = ["qiskit-ibm-runtime-mcp-server>=0.6.2"]
+qiskit = ["qiskit-mcp-server>=0.3.3"]
+docs = ["qiskit-docs-mcp-server>=0.3.1"]
+runtime = ["qiskit-ibm-runtime-mcp-server>=0.6.3"]
 transpiler = ["qiskit-ibm-transpiler-mcp-server>=0.4.2"]
-gym = ["qiskit-gym-mcp-server>=0.4.2"]
+gym = ["qiskit-gym-mcp-server>=0.4.3"]
 # Install all servers (core + community)
 all = [
-    "qiskit-mcp-server>=0.3.2",
-    "qiskit-docs-mcp-server>=0.3.0",
-    "qiskit-ibm-runtime-mcp-server>=0.6.2",
+    "qiskit-mcp-server>=0.3.3",
+    "qiskit-docs-mcp-server>=0.3.1",
+    "qiskit-ibm-runtime-mcp-server>=0.6.3",
     "qiskit-ibm-transpiler-mcp-server>=0.4.2",
-    "qiskit-gym-mcp-server>=0.4.2",
+    "qiskit-gym-mcp-server>=0.4.3",
 ]
 
 # Community servers
 community = [
-    "qiskit-gym-mcp-server>=0.4.2",
+    "qiskit-gym-mcp-server>=0.4.3",
 ]
 
 [project.urls]
