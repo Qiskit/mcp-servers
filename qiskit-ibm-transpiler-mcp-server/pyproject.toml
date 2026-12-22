@@ -1,6 +1,6 @@
 [project]
 name = "qiskit-ibm-transpiler-mcp-server"
-version = "0.4.1"
+version = "0.4.2"
 description = "MCP server for AI Transpiler IBM Quantum services through local and Qiskit IBM Runtime executions"
 readme = "README.md"
 license = "Apache-2.0"

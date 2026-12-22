@@ -4157,7 +4157,7 @@ wheels = [
 
 [[package]]
 name = "qiskit-ibm-transpiler-mcp-server"
-version = "0.4.1"
+version = "0.4.2"
 source = { editable = "qiskit-ibm-transpiler-mcp-server" }
 dependencies = [
     { name = "fastmcp" },
@@ -4342,7 +4342,7 @@ test = [
 
 [[package]]
 name = "qiskit-mcp-servers"
-version = "0.12.1"
+version = "0.12.2"
 source = { editable = "." }
 dependencies = [
     { name = "qiskit-docs-mcp-server" },

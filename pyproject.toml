@@ -1,6 +1,6 @@
 [project]
 name = "qiskit-mcp-servers"
-version = "0.12.1"
+version = "0.12.2"
 description = "Model Context Protocol servers for IBM Quantum services and Qiskit"
 readme = "README.md"
 requires-python = ">=3.10,<3.15"
@@ -28,7 +28,7 @@ dependencies = [
     "qiskit-mcp-server>=0.3.2",
     "qiskit-docs-mcp-server>=0.3.0",
     "qiskit-ibm-runtime-mcp-server>=0.6.2",
-    "qiskit-ibm-transpiler-mcp-server>=0.4.1",
+    "qiskit-ibm-transpiler-mcp-server>=0.4.2",
 ]
 
 [project.optional-dependencies]
@@ -36,14 +36,14 @@ dependencies = [
 qiskit = ["qiskit-mcp-server>=0.3.2"]
 docs = ["qiskit-docs-mcp-server>=0.3.0"]
 runtime = ["qiskit-ibm-runtime-mcp-server>=0.6.2"]
-transpiler = ["qiskit-ibm-transpiler-mcp-server>=0.4.1"]
+transpiler = ["qiskit-ibm-transpiler-mcp-server>=0.4.2"]
 gym = ["qiskit-gym-mcp-server>=0.4.2"]
 # Install all servers (core + community)
 all = [
     "qiskit-mcp-server>=0.3.2",
     "qiskit-docs-mcp-server>=0.3.0",
     "qiskit-ibm-runtime-mcp-server>=0.6.2",
-    "qiskit-ibm-transpiler-mcp-server>=0.4.1",
+    "qiskit-ibm-transpiler-mcp-server>=0.4.2",
     "qiskit-gym-mcp-server>=0.4.2",
 ]
 
