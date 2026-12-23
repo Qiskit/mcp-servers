@@ -1,6 +1,6 @@
 [project]
 name = "qiskit-mcp-server"
-version = "0.3.2"
+version = "0.3.3"
 description = "MCP server for Qiskit quantum computing capabilities with circuit serialization utilities"
 readme = "README.md"
 license = "Apache-2.0"
