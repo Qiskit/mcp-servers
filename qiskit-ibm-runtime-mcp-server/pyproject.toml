@@ -25,7 +25,6 @@ dependencies = [
     "qiskit-mcp-server",
     "pydantic>=2.0.0",
     "python-dotenv>=1.0.0",
-    "nest-asyncio>=1.5.0",
 ]
 
 [tool.uv.sources]

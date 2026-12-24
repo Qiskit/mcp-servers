@@ -37,6 +37,22 @@ from qiskit_ibm_runtime_mcp_server.ibm_runtime import (
     setup_ibm_quantum_account,
     usage_info,
 )
+from qiskit_ibm_runtime_mcp_server.utils import _run_async
+
+
+async def _answer() -> int:
+    return 42
+
+
+class TestRunAsync:
+    """Tests for _run_async with and without a running event loop."""
+
+    def test_without_running_loop(self):
+        assert _run_async(_answer()) == 42
+
+    async def test_inside_running_loop(self):
+        """A running loop (e.g., Jupyter) cannot be re-entered, so a worker thread is used."""
+        assert _run_async(_answer()) == 42
 
 
 class TestWithSyncDecorator:

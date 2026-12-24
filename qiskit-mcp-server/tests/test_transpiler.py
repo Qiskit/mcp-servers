@@ -353,6 +353,13 @@ class TestSyncInterface:
         assert result["status"] == "success"
         assert "basis_gate_sets" in result
 
+    async def test_sync_inside_running_loop(self) -> None:
+        """Test .sync works when an event loop is already running (e.g., Jupyter)."""
+        result = get_available_basis_gates.sync()
+
+        assert result["status"] == "success"
+        assert "basis_gate_sets" in result
+
 
 class TestCircuitFormat:
     """Tests for circuit format support (QASM3, QPY, QASM2 fallback)."""
