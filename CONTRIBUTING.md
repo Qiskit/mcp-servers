@@ -157,7 +157,6 @@ git commit -m "fix: description of bug that was fixed"
 - Tools are defined with `@mcp.tool()` decorator
 - Resources are defined with `@mcp.resource()` decorator
 - Async functions for all MCP handlers
-- Use `nest_asyncio` when synchronous wrappers are needed for DSPy/Jupyter compatibility
 
 ### Error Handling
 

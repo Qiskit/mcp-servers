@@ -28,22 +28,14 @@ via the `.sync` attribute:
     result = transpile_circuit.sync(qasm_str, optimization_level=2)
 
 The sync wrapper handles event loop management automatically, including
-nested event loops in Jupyter notebooks (via nest_asyncio).
+event loops that are already running, as in Jupyter notebooks.
 """
 
 import asyncio
 from collections.abc import Callable, Coroutine
+from concurrent.futures import ThreadPoolExecutor
 from functools import wraps
 from typing import Any, TypeVar
-
-
-# Apply nest_asyncio to allow running async code in environments with existing event loops
-try:
-    import nest_asyncio
-
-    nest_asyncio.apply()
-except ImportError:
-    pass
 
 
 F = TypeVar("F", bound=Callable[..., Any])
@@ -58,16 +50,14 @@ def _run_async(coro: Coroutine[Any, Any, T]) -> T:
     - Running in a standard Python script without an event loop
     """
     try:
-        loop = asyncio.get_event_loop()
-        if loop.is_running():
-            # We're in a running loop (e.g., Jupyter), use run_until_complete
-            # This works because nest_asyncio allows nested loops
-            return loop.run_until_complete(coro)
-        else:
-            return loop.run_until_complete(coro)
+        asyncio.get_running_loop()
     except RuntimeError:
-        # No event loop exists, create one
+        # No running event loop: run the coroutine on a new one
         return asyncio.run(coro)
+    # A loop is already running (e.g., Jupyter) and cannot be re-entered,
+    # so run the coroutine on its own loop in a worker thread
+    with ThreadPoolExecutor(max_workers=1) as executor:
+        return executor.submit(asyncio.run, coro).result()
 
 
 def with_sync(func: F) -> F:

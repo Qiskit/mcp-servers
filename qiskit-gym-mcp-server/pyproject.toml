@@ -23,7 +23,6 @@ dependencies = [
     "fastmcp>=3.2.0,<4",
     "qiskit-gym>=0.3.0",
     "qiskit>=1.3.0,<3",
-    "nest-asyncio>=1.5.0",
     "qiskit-mcp-server",
     "pydantic>=2.0.0",
     "qiskit-ibm-runtime>=0.34.0",  # For fake backends (exact IBM topologies without credentials)

@@ -3897,7 +3897,6 @@ version = "0.4.3"
 source = { editable = "qiskit-gym-mcp-server" }
 dependencies = [
     { name = "fastmcp" },
-    { name = "nest-asyncio" },
     { name = "pydantic" },
     { name = "qiskit" },
     { name = "qiskit-gym" },
@@ -3964,7 +3963,6 @@ requires-dist = [
     { name = "langchain-anthropic", marker = "extra == 'examples'", specifier = ">=0.3.0" },
     { name = "langchain-mcp-adapters", marker = "extra == 'examples'", specifier = ">=0.1.0" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.15.0" },
-    { name = "nest-asyncio", specifier = ">=1.5.0" },
     { name = "pydantic", specifier = ">=2.0.0" },
     { name = "pytest", marker = "extra == 'test'", specifier = ">=8.4.2" },
     { name = "pytest-asyncio", marker = "extra == 'test'", specifier = ">=1.2.0" },
@@ -4026,7 +4024,6 @@ version = "0.6.3"
 source = { editable = "qiskit-ibm-runtime-mcp-server" }
 dependencies = [
     { name = "fastmcp" },
-    { name = "nest-asyncio" },
     { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "qiskit-ibm-runtime" },
@@ -4088,7 +4085,6 @@ requires-dist = [
     { name = "langchain", marker = "extra == 'examples'", specifier = ">=1.2.0" },
     { name = "langchain-mcp-adapters", marker = "extra == 'examples'", specifier = ">=0.1.0" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.15.0" },
-    { name = "nest-asyncio", specifier = ">=1.5.0" },
     { name = "pre-commit", marker = "extra == 'dev'", specifier = ">=3.5.0" },
     { name = "pydantic", specifier = ">=2.0.0" },
     { name = "pytest", marker = "extra == 'test'", specifier = ">=7.4.0" },
@@ -4161,7 +4157,6 @@ version = "0.4.2"
 source = { editable = "qiskit-ibm-transpiler-mcp-server" }
 dependencies = [
     { name = "fastmcp" },
-    { name = "nest-asyncio" },
     { name = "qiskit-ibm-runtime" },
     { name = "qiskit-ibm-transpiler" },
     { name = "qiskit-mcp-server" },
@@ -4213,7 +4208,6 @@ requires-dist = [
     { name = "bandit", extras = ["toml"], marker = "extra == 'test'", specifier = ">=1.9.2" },
     { name = "fastmcp", specifier = ">=3.2.0,<4" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.15.0" },
-    { name = "nest-asyncio", specifier = ">=1.5.0" },
     { name = "pytest", marker = "extra == 'test'", specifier = ">=8.4.2" },
     { name = "pytest-asyncio", marker = "extra == 'test'", specifier = ">=1.2.0" },
     { name = "pytest-cov", marker = "extra == 'test'", specifier = ">=4.1.0" },
@@ -4251,7 +4245,6 @@ version = "0.3.3"
 source = { editable = "qiskit-mcp-server" }
 dependencies = [
     { name = "fastmcp" },
-    { name = "nest-asyncio" },
     { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "qiskit" },
@@ -4306,7 +4299,6 @@ requires-dist = [
     { name = "bandit", extras = ["toml"], marker = "extra == 'dev'", specifier = ">=1.7.0" },
     { name = "fastmcp", specifier = ">=3.2.0,<4" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.15.0" },
-    { name = "nest-asyncio", specifier = ">=1.5.0" },
     { name = "pre-commit", marker = "extra == 'dev'", specifier = ">=3.5.0" },
     { name = "pydantic", specifier = ">=2.0.0" },
     { name = "pytest", marker = "extra == 'test'", specifier = ">=7.4.0" },
