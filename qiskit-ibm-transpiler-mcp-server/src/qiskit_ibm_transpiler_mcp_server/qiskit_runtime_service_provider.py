@@ -14,6 +14,7 @@ import threading
 from typing import Any, Optional
 
 from qiskit_ibm_runtime import QiskitRuntimeService
+from qiskit_ibm_runtime.accounts import AccountNotFoundError
 
 
 # Placeholder tokens that should be rejected during validation
@@ -81,10 +82,13 @@ class QiskitRuntimeServiceProvider:
                 service = QiskitRuntimeService(channel=channel)
                 logger.info("Initialized IBM Runtime service from saved credentials")
                 return service
-            except Exception as e:
+            except AccountNotFoundError as e:
                 raise ValueError(
                     "No IBM Quantum token provided and no saved credentials available"
                 ) from e
+            except Exception as e:
+                logger.error(f"Failed to initialize IBM Runtime service: {e}")
+                raise ValueError(f"Failed to initialize IBM Runtime service: {e}") from e
 
         # If a token is provided, validate it's not a placeholder before saving.
         # Reject tokens that are all the same character (e.g., "xxxx", "0000")

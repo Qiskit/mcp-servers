@@ -12,6 +12,8 @@
 from unittest.mock import MagicMock
 
 import pytest
+from ibm_cloud_sdk_core import ApiException
+from qiskit_ibm_runtime.accounts import AccountNotFoundError
 from qiskit_ibm_transpiler_mcp_server.qiskit_runtime_service_provider import (
     QiskitRuntimeServiceProvider,
 )
@@ -191,7 +193,7 @@ class TestInitializeService:
             "qiskit_ibm_transpiler_mcp_server.qiskit_runtime_service_provider.QiskitRuntimeService",
             autospec=True,
         )
-        qiskit_runtime_service_mock.side_effect = Exception("No account")
+        qiskit_runtime_service_mock.side_effect = AccountNotFoundError("Unable to find account.")
 
         qsp = QiskitRuntimeServiceProvider()
 
@@ -199,6 +201,24 @@ class TestInitializeService:
             qsp._initialize_service()
 
         assert "No IBM Quantum token provided" in str(exc_info.value)
+
+    def test_initialize_service_reports_underlying_error(self, mocker):
+        """Test that a failure other than a missing account keeps the real cause."""
+        qiskit_runtime_service_mock = mocker.patch(
+            "qiskit_ibm_transpiler_mcp_server.qiskit_runtime_service_provider.QiskitRuntimeService",
+            autospec=True,
+        )
+        qiskit_runtime_service_mock.side_effect = ApiException(
+            400, message="Provided API key has expired."
+        )
+
+        qsp = QiskitRuntimeServiceProvider()
+
+        with pytest.raises(ValueError) as exc_info:
+            qsp._initialize_service()
+
+        assert "Provided API key has expired." in str(exc_info.value)
+        assert "No IBM Quantum token provided" not in str(exc_info.value)
 
     def test_initialize_service_invalid_token(self, mocker):
         """Test initialization with invalid token."""
